@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".splashScreen"
+
+    android:orientation="vertical"
+android:background="@drawable/background"
+    android:gravity="bottom|center"
+
+    >
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+android:text="Welcome to my Profile"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        ></TextView>
+
+
+    <ProgressBar
+        android:id="@+id/progressBarId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_margin="30dp"
+        android:progressBackgroundTint="#6B1E78"
+        android:progressTint="#CEA417"
+
+        ></ProgressBar>
+
+
+
+</LinearLayout>
